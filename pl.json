@@ -375,7 +375,7 @@
     "buyingFactorsOnlyLeftInStock": "Zostało tylko {{count}} w magazynie",
     "aiHighlightsHeading": "Warto wiedzieć przed zakupem",
     "aiHighlightsFooterWithReviews": "Podsumowanie na podstawie informacji o produkcie i opinii.",
-    "aiHighlightsTellMeMore": "Powiedz mi więcej o: {{highlight}}",
-    "aiHighlightsWhyYoullLoveIt": "Dlaczego to pokochasz"
+    "aiHighlightsFooterProductInfo": "Podsumowanie na podstawie informacji o produkcie.",
+    "aiHighlightsTellMeMore": "Powiedz mi więcej o: {{highlight}}"
   }
 }

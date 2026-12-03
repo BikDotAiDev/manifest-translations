@@ -159,7 +159,7 @@
     "buyingFactorsOnlyLeftInStock": "В наличии осталось всего {{count}}",
     "aiHighlightsHeading": "Что важно знать перед покупкой",
     "aiHighlightsFooterWithReviews": "Составлено на основе информации о товаре и отзывов.",
-    "aiHighlightsTellMeMore": "Расскажи подробнее о: {{highlight}}",
-    "aiHighlightsWhyYoullLoveIt": "Почему вам понравится"
+    "aiHighlightsFooterProductInfo": "Составлено на основе информации о товаре.",
+    "aiHighlightsTellMeMore": "Расскажи подробнее о: {{highlight}}"
   }
 }

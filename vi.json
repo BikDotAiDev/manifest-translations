@@ -375,7 +375,7 @@
     "buyingFactorsOnlyLeftInStock": "Chỉ còn {{count}} sản phẩm trong kho",
     "aiHighlightsHeading": "Điều cần biết trước khi mua",
     "aiHighlightsFooterWithReviews": "Tóm tắt từ thông tin sản phẩm và đánh giá.",
-    "aiHighlightsTellMeMore": "Cho tôi biết thêm về: {{highlight}}",
-    "aiHighlightsWhyYoullLoveIt": "Lý do bạn sẽ yêu thích"
+    "aiHighlightsFooterProductInfo": "Tóm tắt từ thông tin sản phẩm.",
+    "aiHighlightsTellMeMore": "Cho tôi biết thêm về: {{highlight}}"
   }
 }

@@ -372,7 +372,7 @@
     "buyingFactorsOnlyLeftInStock": "库存仅剩 {{count}} 件",
     "aiHighlightsHeading": "购买前须知",
     "aiHighlightsFooterWithReviews": "根据商品信息和评价总结。",
-    "aiHighlightsTellMeMore": "详细介绍一下：{{highlight}}",
-    "aiHighlightsWhyYoullLoveIt": "你会喜欢它的理由"
+    "aiHighlightsFooterProductInfo": "根据商品信息总结。",
+    "aiHighlightsTellMeMore": "详细介绍一下：{{highlight}}"
   }
 }

@@ -375,7 +375,7 @@
     "buyingFactorsOnlyLeftInStock": "Kun {{count}} tilbage på lager",
     "aiHighlightsHeading": "Godt at vide før køb",
     "aiHighlightsFooterWithReviews": "Opsummeret fra produktinfo og anmeldelser.",
-    "aiHighlightsTellMeMore": "Fortæl mig mere om: {{highlight}}",
-    "aiHighlightsWhyYoullLoveIt": "Derfor vil du elske den"
+    "aiHighlightsFooterProductInfo": "Opsummeret fra produktinformation.",
+    "aiHighlightsTellMeMore": "Fortæl mig mere om: {{highlight}}"
   }
 }

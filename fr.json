@@ -363,7 +363,7 @@
     "buyingFactorsOnlyLeftInStock": "Plus que {{count}} en stock",
     "aiHighlightsHeading": "À savoir avant d'acheter",
     "aiHighlightsFooterWithReviews": "Résumé à partir des infos produit et des avis.",
-    "aiHighlightsTellMeMore": "Dites-m'en plus sur : {{highlight}}",
-    "aiHighlightsWhyYoullLoveIt": "Pourquoi vous allez l'adorer"
+    "aiHighlightsFooterProductInfo": "Résumé à partir des informations produit.",
+    "aiHighlightsTellMeMore": "Dites-m'en plus sur : {{highlight}}"
   }
 }

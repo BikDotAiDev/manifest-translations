@@ -578,8 +578,8 @@
     "buyingFactorsOnlyLeftInStock": "เหลือในสต็อกเพียง {{count}} ชิ้น",
     "aiHighlightsHeading": "สิ่งที่ควรรู้ก่อนซื้อ",
     "aiHighlightsFooterWithReviews": "สรุปจากข้อมูลสินค้าและรีวิว",
-    "aiHighlightsTellMeMore": "บอกเพิ่มเติมเกี่ยวกับ: {{highlight}}",
-    "aiHighlightsWhyYoullLoveIt": "เหตุผลที่คุณจะชอบ"
+    "aiHighlightsFooterProductInfo": "สรุปจากข้อมูลสินค้า",
+    "aiHighlightsTellMeMore": "บอกเพิ่มเติมเกี่ยวกับ: {{highlight}}"
   },
   "others": {
     "popUpMessages": {

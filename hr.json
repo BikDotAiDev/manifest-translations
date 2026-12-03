@@ -398,8 +398,8 @@
     "buyingFactorsOnlyLeftInStock": "Na zalihi još samo {{count}}",
     "aiHighlightsHeading": "Prije kupnje znajte",
     "aiHighlightsFooterWithReviews": "Sažeto iz informacija o proizvodu i recenzija.",
-    "aiHighlightsTellMeMore": "Reci mi više o: {{highlight}}",
-    "aiHighlightsWhyYoullLoveIt": "Zašto će vam se svidjeti"
+    "aiHighlightsFooterProductInfo": "Sažeto iz informacija o proizvodu.",
+    "aiHighlightsTellMeMore": "Reci mi više o: {{highlight}}"
   },
   "others": {
     "popUpMessages": {
