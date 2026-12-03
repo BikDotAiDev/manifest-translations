@@ -356,7 +356,7 @@
     "buyingFactorsOnlyLeftInStock": "庫存僅剩 {{count}} 件",
     "aiHighlightsHeading": "購買前須知",
     "aiHighlightsFooterWithReviews": "根據商品資訊和評價整理。",
-    "aiHighlightsTellMeMore": "詳細介紹一下：{{highlight}}",
-    "aiHighlightsWhyYoullLoveIt": "你會喜歡它的理由"
+    "aiHighlightsFooterProductInfo": "根據商品資訊整理。",
+    "aiHighlightsTellMeMore": "詳細介紹一下：{{highlight}}"
   }
 }

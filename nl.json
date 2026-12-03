@@ -375,7 +375,7 @@
     "buyingFactorsOnlyLeftInStock": "Nog maar {{count}} op voorraad",
     "aiHighlightsHeading": "Goed om te weten voor je koopt",
     "aiHighlightsFooterWithReviews": "Samengevat uit productinfo en reviews.",
-    "aiHighlightsTellMeMore": "Vertel me meer over: {{highlight}}",
-    "aiHighlightsWhyYoullLoveIt": "Waarom je dit geweldig gaat vinden"
+    "aiHighlightsFooterProductInfo": "Samengevat uit productinformatie.",
+    "aiHighlightsTellMeMore": "Vertel me meer over: {{highlight}}"
   }
 }
